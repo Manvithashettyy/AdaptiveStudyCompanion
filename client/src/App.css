@@ -1,0 +1,181 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F7EEE5;
+    color: #713B4B;
+}
+
+button {
+    background-color: #713B4B;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+    margin-top: 15px;
+}
+
+button:hover {
+    background-color: #A65F70;
+}
+
+button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0 18px;
+    border: 1px solid #DDAEAD;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+label {
+    font-weight: bold;
+}
+
+.home-page {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+}
+
+.home-card {
+    background-color: white;
+    width: 100%;
+    max-width: 550px;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.home-card h1 {
+    text-align: center;
+    margin-bottom: 12px;
+}
+
+.home-card p {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #A65F70;
+}
+
+.page {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.page > h1 {
+    margin-bottom: 25px;
+}
+
+.card {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 22px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+.card h2 {
+    margin-bottom: 18px;
+    color: #713B4B;
+}
+
+.card h3 {
+    margin: 15px 0 8px;
+}
+
+.card p {
+    line-height: 1.6;
+}
+
+.card ul {
+    padding-left: 25px;
+    line-height: 2;
+}
+
+.flashcard {
+    background-color: #F7EEE5;
+    padding: 18px;
+    margin: 15px 0;
+    border-radius: 8px;
+}
+
+.question {
+    border-bottom: 1px solid #DDAEAD;
+    padding: 20px 0;
+}
+
+.option {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px;
+    margin: 8px 0;
+    background-color: #F7EEE5;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: normal;
+}
+
+.option input {
+    width: auto;
+    margin: 0;
+    accent-color: #713B4B;
+}
+
+.progress {
+    width: 100%;
+    height: 12px;
+    background-color: #F7EEE5;
+    border-radius: 10px;
+    margin: 10px 0 20px;
+}
+
+.progress-fill {
+    height: 100%;
+    background-color: #A65F70;
+    border-radius: 10px;
+}
+
+.correct {
+    color: green;
+}
+
+.incorrect, .error {
+    color: #c0392b;
+}
+
+@media (max-width: 600px) {
+    .page {
+        margin: 15px auto;
+        padding: 12px;
+    }
+
+    .card, .home-card {
+        padding: 20px;
+    }
+
+    .home-card h1 {
+        font-size: 25px;
+    }
+}
